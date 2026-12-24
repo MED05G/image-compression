@@ -1,0 +1,9 @@
+# created by main_demo and save_compressed
+results/
+*.gbp
+*.svdc
+
+# editor and system files
+*.asv
+*.m~
+.DS_Store
